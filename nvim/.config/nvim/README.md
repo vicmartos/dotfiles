@@ -32,7 +32,7 @@ q or Esc closes it. Scroll normally and use / to search.
 ## Local adaptations
 
 Namespace vicmartos/Vicmartos; Solarized Osaka vivid with transparency.
-No Copilot or Omarchy theme following. No nb, Herdr, session manager or Markdown
+No Copilot or Omarchy theme following. No Herdr, session manager or Markdown
 preview integration. C# support uses Roslyn and Tree-sitter parsing.
 Lazygit commands use POSIX shell syntax. CSS server is provisioned; unprovisioned
 GLSL server disabled. Current upstream behavior takes precedence over the article.
