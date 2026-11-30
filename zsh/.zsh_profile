@@ -1,5 +1,0 @@
-export XDG_CONFIG_HOME=$HOME/.config
-export ELECTRON_OZONE_PLATFORM_HINT=auto
-export ZK_NOTEBOOK_DIR=~/notes
-
-export PATH
