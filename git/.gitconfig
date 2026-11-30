@@ -9,8 +9,8 @@
   navigate = true
   line-numbers = true
 [credential]
-  # TODO: Remove this at some point after checking how can I enable git credential at work with MacOS
-  helper = /mnt/c/Program\\ Files/Git/mingw64/bin/git-credential-manager.exe
+	helper = 
+	helper = /usr/local/share/gcm-core/git-credential-manager
 [credential "https://github.com"]
 	helper =
 	helper = !gh auth git-credential
@@ -82,3 +82,5 @@
 [include]
   path = ~/.gitconfig.local
 
+[credential "https://dev.azure.com"]
+	useHttpPath = true
