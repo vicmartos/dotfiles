@@ -7,21 +7,18 @@ Install the appropriate profile with GNU Stow:
 # or
 ./arch_wsl
 # or
-./mac
+./mac_init.sh && ./mac
 ```
 
 The profiles install shared shell (Bash or Zsh), Git, Neovim, and local-bin
-configuration.
+configuration. On macOS, `mac_init.sh` installs Homebrew when it is missing,
+then the packages used by the mac profile. `./mac` stows that profile.
 
 ## Zsh (macOS)
 
 The Zsh setup is minimal and does not use Oh My Zsh. The prompt is
 [Starship](https://starship.rs); autosuggestions and syntax highlighting are
-sourced directly from their packages.
-
-```bash
-brew install starship zoxide fzf eza zsh-autosuggestions zsh-syntax-highlighting
-```
+sourced directly from their Homebrew packages.
 
 - `.zshenv`: minimal environment for every shell.
 - `.zprofile`: login shell PATH, Homebrew, and .NET setup.
