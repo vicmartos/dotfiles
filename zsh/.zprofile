@@ -29,6 +29,7 @@ fi
 # User binaries
 path=(
   "$HOME/.local/bin"
+  "$HOME/.local/tmux-sessionizer"
   $path
 )
 

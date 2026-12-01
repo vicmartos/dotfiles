@@ -1,0 +1,3 @@
+[submodule "bin/.local/tmux-sessionizer"]
+	path = bin/.local/tmux-sessionizer
+	url = https://github.com/vicmartos/tmux-sessionizer.git

@@ -13,10 +13,12 @@ PATH="$HOME/.dotnet:$PATH"
 PATH="$PATH:$HOME/.dotnet/tools"
 PATH="$PATH:$HOME/.opencode/bin"
 PATH="$PATH:$HOME/.local/bin"
+PATH="$PATH:$HOME/.local/tmux-sessionizer"
 PATH="$PATH:$HOME/.dotnetup"
 PATH="$PATH:$HOME/.local/share/dotnetup/dotnet"
 
 alias lg=lazygit
+alias t=tmux-sessionizer
 alias hw=herdr-workspacer
 # Emacs
 # emacsclient does not pass COLORTERM to the daemon, so an xterm-256color

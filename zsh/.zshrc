@@ -39,6 +39,7 @@ bindkey '^X^E' edit-command-line
 
 # --- Aliases ---------------------------------------------------------------
 alias lg=lazygit
+alias t=tmux-sessionizer
 alias hw=herdr-workspacer
 alias ls=eza
 alias v=nvim
