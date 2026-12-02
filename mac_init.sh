@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # Install Homebrew if needed, then the packages used by the mac Stow profile
-# (zsh, bin, git, nvim, tmux, tmux-sessionizer). Stow itself is included so
+# (zsh, bin, git, lazygit, nvim, tmux, tmux-sessionizer). Stow itself is included so
 # ./mac can run afterwards. Language servers and formatters are left to Mason.
 
 set -euo pipefail

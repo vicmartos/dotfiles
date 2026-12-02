@@ -3,7 +3,7 @@
 set -euo pipefail
 
 if [[ -z "${STOW_FOLDERS:-}" ]]; then
-  STOW_FOLDERS="zsh,bin,git,nvim,tmux,tmux-sessionizer"
+  STOW_FOLDERS="zsh,bin,git,lazygit,nvim,tmux,tmux-sessionizer"
 fi
 
 if [[ -z "${DOTFILES:-}" ]]; then
