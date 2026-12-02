@@ -1,0 +1,4 @@
+# Copy to tmux-sessionizer.local.conf (git ignored) for per machine settings.
+# Sourced after tmux-sessionizer.conf. Missing paths are skipped.
+TS_ABSOLUTE_PATHS=(~/workspace)
+# TS_EXTRA_SEARCH_PATHS=(~/other/root:2)
