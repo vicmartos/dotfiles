@@ -29,6 +29,21 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 	end,
 })
 
+-- Soft-wrap prose documents (display only; does not change the file)
+vim.api.nvim_create_autocmd("FileType", {
+	group = augroup,
+	pattern = { "markdown", "markdown.mdx", "text", "gitcommit", "plaintext" },
+	callback = function()
+		vim.opt_local.wrap = true
+		vim.opt_local.linebreak = true -- wrap at word boundaries
+		vim.opt_local.breakindent = true -- keep indent on wrapped lines
+
+		-- Move by visible (wrapped) lines with j/k
+		vim.keymap.set({ "n", "x" }, "j", "gj", { buffer = true, silent = true })
+		vim.keymap.set({ "n", "x" }, "k", "gk", { buffer = true, silent = true })
+	end,
+})
+
 -- Custom filetypes
 vim.filetype.add({
 	extension = {
