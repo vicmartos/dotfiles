@@ -30,7 +30,9 @@ keymap.set("n", "<Leader>o", "o<Esc>^Da", opts)
 keymap.set("n", "<Leader>O", "O<Esc>^Da", opts)
 
 -- Jumplist
-keymap.set("n", "<C-m>", "<C-i>", opts)
+-- An unmapped <C-i> falls back to the <tab> mapping below, even when the
+-- terminal sends it as a distinct key, so give it an explicit mapping
+keymap.set("n", "<C-i>", "<C-i>", opts)
 
 -- New tab
 keymap.set("n", "te", ":tabedit<CR>")

@@ -43,10 +43,10 @@ The document is a read-only snapshot; reopen it after editing KEYMAPS.md.
 | Tab / S-Tab | N | Next / previous tab |
 | ss / sv | N | Horizontal / vertical split |
 | sh / sj / sk / sl | N | Focus left / below / above / right window |
-| C-m | N | Jump forward in jumplist (built-in C-i behavior) |
+| C-i | N | Jump forward in jumplist (when the terminal sends C-i distinctly from Tab) |
 
-C-m may also be sent by Enter, depending on the terminal keyboard protocol.
-Tab replaces the usual C-i jumplist shortcut when those keys are indistinguishable.
+C-i is mapped to itself because Neovim otherwise falls back to the Tab mapping.
+If the terminal sends C-i and Tab as the same key, C-i switches tabs instead.
 
 ## Editing and registers
 
