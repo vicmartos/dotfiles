@@ -76,10 +76,21 @@ vim.opt.wildignore:append({ "*.o", "*.obj", "*.pyc", "*.class", "*.jar" })
 vim.opt.fillchars:append("diff:╱")
 
 -- For floating cmdline and messages
-vim.opt.messagesopt:append("maxheight:50,timeout:5000")
+-- 0.13 moved the message timeout and cmdline height into 'messagesopt'
+local ui2_win = {
+	dialog = { height = 0.5 },
+	msg = { height = 0.3 },
+	pager = { height = 0.5 },
+}
+if vim.fn.has("nvim-0.13") == 1 then
+	vim.opt.messagesopt:append("maxheight:50,timeout:5000")
+else
+	ui2_win.cmd = { height = 0.5 }
+	ui2_win.msg.timeout = 5000
+end
 require("vim._core.ui2").enable({
 	enable = true,
-	msg = {
+	msg = vim.tbl_extend("error", ui2_win, {
 		targets = {
 			[""] = "msg",
 			empty = "cmd",
@@ -108,8 +119,5 @@ require("vim._core.ui2").enable({
 			wmsg = "msg",
 			typed_cmd = "cmd",
 		},
-		dialog = { height = 0.5 },
-		msg = { height = 0.3 },
-		pager = { height = 0.5 },
-	},
+	}),
 })
