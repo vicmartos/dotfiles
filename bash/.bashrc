@@ -11,6 +11,10 @@ export EDITOR='nvim'
 export VISUAL='nvim'
 
 alias lg=lazygit
+# Inside Orca, layer the overlay that opens files in Orca tabs
+if [[ ${TERM_PROGRAM-} == Orca && -f $HOME/.config/lazygit/orca.yml ]]; then
+  alias lg='lazygit -ucf "$HOME/.config/lazygit/config.yml,$HOME/.config/lazygit/orca.yml"'
+fi
 alias t=tmux-sessionizer
 alias hw=herdr-workspacer
 alias ls=eza
