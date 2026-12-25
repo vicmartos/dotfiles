@@ -1,0 +1,5 @@
+# Overlay for running lazygit inside Orca, loaded on top of config.yml:
+#   lazygit -ucf "$HOME/.config/lazygit/config.yml,$HOME/.config/lazygit/orca.yml"
+os:
+  # `o` opens the selected file as a tab in the current Orca worktree.
+  open: orca file open --focus {{filename}}
