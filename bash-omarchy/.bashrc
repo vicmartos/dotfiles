@@ -40,3 +40,4 @@ emacsclient() {
   fi
   command emacsclient "$@"
 }
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
