@@ -85,7 +85,7 @@ mapping; pause for the short action or complete the longer sequence promptly.
 | Space cl | N | LSP configuration picker |
 | Space f | N, X | Format via Conform (Visual selection when supported) |
 | ]] / [[ | N, T | Next / previous highlighted reference; accepts count |
-| Space i | N | Currently does nothing; inlay hint toggle is commented out |
+| Space i | N | Toggle inlay hints in all buffers |
 
 LSP actions require a suitable attached language server. Formatting also runs
 on save; :ToggleFormatter toggles save formatting for the current buffer.
